@@ -21,21 +21,30 @@ jobs:
         run: |
           shopt -s nullglob
           mkdir -p episodes
+          # (a) small single files: incoming/NAME.b64  -> episodes/NAME (.mp3) or ./NAME
           for f in incoming/*.b64; do
             base=$(basename "$f" .b64)
-            case "$base" in
-              *.mp3) out="episodes/$base" ;;
-              *) out="$base" ;;
-            esac
-            base64 -d "$f" > "$out"
-            git rm -q "$f"
+            case "$base" in *.mp3) out="episodes/$base" ;; *) out="$base" ;; esac
+            base64 -d "$f" > "$out"; git rm -q "$f"
             echo "decoded $f -> $out ($(stat -c %s "$out") bytes)"
+          done
+          # (b) split files: incoming/NAME.b64.part000.. + incoming/NAME.b64.ready (contains part count)
+          for r in incoming/*.b64.ready; do
+            name=$(basename "$r" .b64.ready)
+            want=$(tr -d '[:space:]' < "$r")
+            have=$(ls incoming/"$name".b64.part* 2>/dev/null | wc -l)
+            if [ "$want" != "$have" ]; then echo "SKIP $name: want $want parts, have $have"; continue; fi
+            case "$name" in *.mp3) out="episodes/$name" ;; *) out="$name" ;; esac
+            cat incoming/"$name".b64.part* | base64 -d > "$out"
+            git rm -q incoming/"$name".b64.part* "$r"
+            echo "decoded $name from $have parts -> $out ($(stat -c %s "$out") bytes)"
           done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "nothing to commit"; else
             git commit -q -m "publish: decode incoming files"
+            git pull -q --rebase
             git push
           fi
       - name: Enable Pages (main, root) if needed
