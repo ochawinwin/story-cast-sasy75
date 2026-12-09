@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Smart Story – ประจำวัน</title>
+    <link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link>
+    <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>สตอรี่ประจำวันภาษาไทย ธุรกิจ เทคโนโลยี และไอเดียที่น่าสนใจ วันละ 2 ตอน (10:15 และ 18:00) เสียงอ่านโดย AI สำหรับฟังส่วนตัว</description>
+    <language>th</language>
+    <lastBuildDate>Thu, 10 Dec 2026 02:24:26 +0700</lastBuildDate>
+    <itunes:author>Ochawin&#x27;s Smart Story</itunes:author>
+    <itunes:summary>สตอรี่ประจำวันภาษาไทย ธุรกิจ เทคโนโลยี และไอเดียที่น่าสนใจ วันละ 2 ตอน (10:15 และ 18:00) เสียงอ่านโดย AI สำหรับฟังส่วนตัว</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Smart Story – ประจำวัน</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>AI Hay: สตาร์ทอัพเวียดนามที่กล้าสู้ ChatGPT ในบ้านตัวเอง ด้วยการ &quot;เข้าใจคนท้องถิ่นให้ลึกกว่า&quot;</title>
+      <description>ลองนึกภาพแบบนี้นะครับ ถ้าวันนี้มีคนบอกคุณว่า เขาจะทำแอป AI ถามตอบภาษาไทย แข่งกับ ChatGPT, Gemini และยักษ์ใหญ่ระดับโลกทั้งหมด ในประเทศของเราเอง คุณคิดว่าเขาจะรอดไหมครับ หลายคนคงยิ้มแล้วบอกว่า อย่าเลย สู้เงินทุนเขาไม่ได้หรอก
+แหล่งที่มา: Tuoi Tre News https://news.tuoitre.vn/vietnamese-ai-startup-raises-fresh-funding-led-by-singapore-based-fund-as-user-base-nearly-triples-103261207185112499.htm | VnExpress International https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-startup-ai-hay-raises-over-26m-in-total-funding-5153389.html | TNGlobal https://technode.global/2026/12/07/vietnams-ai-company-ai-hay-raises-new-round-led-by-gentree-funding-totaling-26m/ | Dealroom News https://dealroom.co/news/179229-vietnam-s-ai-hay-raises-26m-led-by-gentree-fund/</description>
+      <content:encoded><![CDATA[<p>ลองนึกภาพแบบนี้นะครับ ถ้าวันนี้มีคนบอกคุณว่า เขาจะทำแอป AI ถามตอบภาษาไทย แข่งกับ ChatGPT, Gemini และยักษ์ใหญ่ระดับโลกทั้งหมด ในประเทศของเราเอง คุณคิดว่าเขาจะรอดไหมครับ หลายคนคงยิ้มแล้วบอกว่า อย่าเลย สู้เงินทุนเขาไม่ได้หรอก</p><p>แหล่งที่มา:</p><ul><li><a href="https://news.tuoitre.vn/vietnamese-ai-startup-raises-fresh-funding-led-by-singapore-based-fund-as-user-base-nearly-triples-103261207185112499.htm">Tuoi Tre News</a></li><li><a href="https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-startup-ai-hay-raises-over-26m-in-total-funding-5153389.html">VnExpress International</a></li><li><a href="https://technode.global/2026/12/07/vietnams-ai-company-ai-hay-raises-new-round-led-by-gentree-funding-totaling-26m/">TNGlobal</a></li><li><a href="https://dealroom.co/news/179229-vietnam-s-ai-hay-raises-26m-led-by-gentree-fund/">Dealroom News</a></li></ul>]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-09-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-09-1800.mp3" length="6818629" type="audio/mpeg"/>
+      <itunes:title>AI Hay: สตาร์ทอัพเวียดนามที่กล้าสู้ ChatGPT ในบ้านตัวเอง ด้วยการ &quot;เข้าใจคนท้องถิ่นให้ลึกกว่า&quot;</itunes:title>
+      <itunes:duration>00:07:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Bill Gates คนที่อยากให้เทคโนโลยีวิ่งเร็วที่สุดมาทั้งชีวิต วันนี้ขอให้ AI &quot;ช้าลงและมีกติกา&quot;</title>
+      <description>ลองนึกภาพคนคนหนึ่งที่ทั้งชีวิตเชื่อว่าเทคโนโลยีคือคำตอบ เขาสร้าง Microsoft ทำให้คอมพิวเตอร์ไปอยู่บนโต๊ะทำงานแทบทุกบ้าน แล้วใช้เงินที่ได้มาไล่ปราบโรคร้ายทั่วโลกด้วยวัคซีนและนวัตกรรม คนคนนี้คือ Bill Gates และเมื่อสัปดาห์ที่แล้ว…
+แหล่งที่มา: Axios — Bill Gates urges Congress to regulate AI now (4 ธ.ค. 2026) https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation | Axios — Bill Gates warns of years of weekly cyberattacks (3 ธ.ค. 2026) https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks | Gates Notes — My open letter to Congress about AI https://www.gatesnotes.com/an-open-letter-to-congress</description>
+      <content:encoded><![CDATA[<p>ลองนึกภาพคนคนหนึ่งที่ทั้งชีวิตเชื่อว่าเทคโนโลยีคือคำตอบ เขาสร้าง Microsoft ทำให้คอมพิวเตอร์ไปอยู่บนโต๊ะทำงานแทบทุกบ้าน แล้วใช้เงินที่ได้มาไล่ปราบโรคร้ายทั่วโลกด้วยวัคซีนและนวัตกรรม คนคนนี้คือ Bill Gates และเมื่อสัปดาห์ที่แล้ว…</p><p>แหล่งที่มา:</p><ul><li><a href="https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation">Axios — Bill Gates urges Congress to regulate AI now (4 ธ.ค. 2026)</a></li><li><a href="https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks">Axios — Bill Gates warns of years of weekly cyberattacks (3 ธ.ค. 2026)</a></li><li><a href="https://www.gatesnotes.com/an-open-letter-to-congress">Gates Notes — My open letter to Congress about AI</a></li></ul>]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-09-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-09-1015.mp3" length="6192944" type="audio/mpeg"/>
+      <itunes:title>Bill Gates คนที่อยากให้เทคโนโลยีวิ่งเร็วที่สุดมาทั้งชีวิต วันนี้ขอให้ AI &quot;ช้าลงและมีกติกา&quot;</itunes:title>
+      <itunes:duration>00:06:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
