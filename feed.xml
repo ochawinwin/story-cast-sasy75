@@ -1,20 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Smart Story – ประจำวัน</title>
+    <title>Ada – Get Smarter Everyday</title>
     <link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link>
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>สตอรี่ประจำวันภาษาไทย ธุรกิจ เทคโนโลยี และไอเดียที่น่าสนใจ วันละ 2 ตอน (10:15 และ 18:00) เสียงอ่านโดย AI สำหรับฟังส่วนตัว</description>
+    <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:25:29 +0700</lastBuildDate>
-    <itunes:author>Ochawin&#x27;s Smart Story</itunes:author>
-    <itunes:summary>สตอรี่ประจำวันภาษาไทย ธุรกิจ เทคโนโลยี และไอเดียที่น่าสนใจ วันละ 2 ตอน (10:15 และ 18:00) เสียงอ่านโดย AI สำหรับฟังส่วนตัว</itunes:summary>
+    <lastBuildDate>Thu, 10 Dec 2026 18:05:41 +0700</lastBuildDate>
+    <itunes:author>Ada · FutureSkill</itunes:author>
+    <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
-    <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Smart Story – ประจำวัน</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>รถคันสุดท้ายที่ออกจากทริปครอบครัว: บทเรียนจากหนังสือ Fall in Love with the Problem, Not the Solution ของผู้ร่วมก่อตั้ง Waze</title>
+      <description>ปี 2006 Uri Levine ไปเที่ยวกับครอบครัวใหญ่ทางตอนเหนือของอิสราเอล มากันสิบครอบครัว ตกเย็นทุกคนทยอยขับรถกลับ และรถของเขาเป็นคันสุดท้ายที่ออกเดินทาง เขาเล่าว่าตอนนั้นเส้นทางกลับมีให้เลือกแค่สองเส้น เขาเลยทำสิ่งที่ง่ายที่สุด…
+แหล่งที่มา: Next Big Idea Club – Uri Levine สรุป 5 ข้อคิดจากหนังสือ https://nextbigideaclub.com/magazine/fall-love-problem-not-solution-handbook-entrepreneurs-bookbite/39721/ | The Motley Fool – สัมภาษณ์ Uri Levine (2023) https://www.fool.com/investing/2023/03/25/waze-co-founder-uri-levine-on-entrepreneurship-aut/ | Forbes – Uri Levine launches new book (17 ม.ค. 2023) https://www.forbes.com/sites/stephenibaraki/2023/01/17/uri-levine-top-2x-unicorn-builder-launches-new-book-in-2023/</description>
+      <content:encoded><![CDATA[<p>ปี 2006 Uri Levine ไปเที่ยวกับครอบครัวใหญ่ทางตอนเหนือของอิสราเอล มากันสิบครอบครัว ตกเย็นทุกคนทยอยขับรถกลับ และรถของเขาเป็นคันสุดท้ายที่ออกเดินทาง เขาเล่าว่าตอนนั้นเส้นทางกลับมีให้เลือกแค่สองเส้น เขาเลยทำสิ่งที่ง่ายที่สุด…</p><p>แหล่งที่มา:</p><ul><li><a href="https://nextbigideaclub.com/magazine/fall-love-problem-not-solution-handbook-entrepreneurs-bookbite/39721/">Next Big Idea Club – Uri Levine สรุป 5 ข้อคิดจากหนังสือ</a></li><li><a href="https://www.fool.com/investing/2023/03/25/waze-co-founder-uri-levine-on-entrepreneurship-aut/">The Motley Fool – สัมภาษณ์ Uri Levine (2023)</a></li><li><a href="https://www.forbes.com/sites/stephenibaraki/2023/01/17/uri-levine-top-2x-unicorn-builder-launches-new-book-in-2023/">Forbes – Uri Levine launches new book (17 ม.ค. 2023)</a></li></ul>]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-10-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-10-1800.mp3" length="6637234" type="audio/mpeg"/>
+      <itunes:title>รถคันสุดท้ายที่ออกจากทริปครอบครัว: บทเรียนจากหนังสือ Fall in Love with the Problem, Not the Solution ของผู้ร่วมก่อตั้ง Waze</itunes:title>
+      <itunes:duration>00:06:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>SpaceX ครบหกเดือนหลัง IPO ใหญ่ที่สุดในโลก: ธุรกิจโตเกือบสามเท่า แต่หุ้นเพิ่งคลานกลับมาที่ราคาจอง</title>
       <description>ลองนึกภาพนะครับ บริษัทหนึ่งรายได้ไตรมาสล่าสุดโตขึ้น 161 เปอร์เซ็นต์ จากปีก่อน พลิกจากขาดทุนกว่าพันล้านดอลลาร์มาเป็นกำไรสุทธิ 4,400 ล้านดอลลาร์ในไตรมาสเดียว ฟังแบบนี้ใครถือหุ้นก็น่าจะยิ้มแก้มปริ แต่ความจริงคือ…</description>
