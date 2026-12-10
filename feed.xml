@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>สตอรี่ประจำวันภาษาไทย ธุรกิจ เทคโนโลยี และไอเดียที่น่าสนใจ วันละ 2 ตอน (10:15 และ 18:00) เสียงอ่านโดย AI สำหรับฟังส่วนตัว</description>
     <language>th</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:24:55 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:25:29 +0700</lastBuildDate>
     <itunes:author>Ochawin&#x27;s Smart Story</itunes:author>
     <itunes:summary>สตอรี่ประจำวันภาษาไทย ธุรกิจ เทคโนโลยี และไอเดียที่น่าสนใจ วันละ 2 ตอน (10:15 และ 18:00) เสียงอ่านโดย AI สำหรับฟังส่วนตัว</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Smart Story – ประจำวัน</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>SpaceX ครบหกเดือนหลัง IPO ใหญ่ที่สุดในโลก: ธุรกิจโตเกือบสามเท่า แต่หุ้นเพิ่งคลานกลับมาที่ราคาจอง</title>
+      <description>ลองนึกภาพนะครับ บริษัทหนึ่งรายได้ไตรมาสล่าสุดโตขึ้น 161 เปอร์เซ็นต์ จากปีก่อน พลิกจากขาดทุนกว่าพันล้านดอลลาร์มาเป็นกำไรสุทธิ 4,400 ล้านดอลลาร์ในไตรมาสเดียว ฟังแบบนี้ใครถือหุ้นก็น่าจะยิ้มแก้มปริ แต่ความจริงคือ…</description>
+      <content:encoded><![CDATA[<p>ลองนึกภาพนะครับ บริษัทหนึ่งรายได้ไตรมาสล่าสุดโตขึ้น 161 เปอร์เซ็นต์ จากปีก่อน พลิกจากขาดทุนกว่าพันล้านดอลลาร์มาเป็นกำไรสุทธิ 4,400 ล้านดอลลาร์ในไตรมาสเดียว ฟังแบบนี้ใครถือหุ้นก็น่าจะยิ้มแก้มปริ แต่ความจริงคือ…</p>]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-10-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-10-1015.mp3" length="5451902" type="audio/mpeg"/>
+      <itunes:title>SpaceX ครบหกเดือนหลัง IPO ใหญ่ที่สุดในโลก: ธุรกิจโตเกือบสามเท่า แต่หุ้นเพิ่งคลานกลับมาที่ราคาจอง</itunes:title>
+      <itunes:duration>00:05:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Hay: สตาร์ทอัพเวียดนามที่กล้าสู้ ChatGPT ในบ้านตัวเอง ด้วยการ &quot;เข้าใจคนท้องถิ่นให้ลึกกว่า&quot;</title>
       <description>ลองนึกภาพแบบนี้นะครับ ถ้าวันนี้มีคนบอกคุณว่า เขาจะทำแอป AI ถามตอบภาษาไทย แข่งกับ ChatGPT, Gemini และยักษ์ใหญ่ระดับโลกทั้งหมด ในประเทศของเราเอง คุณคิดว่าเขาจะรอดไหมครับ หลายคนคงยิ้มแล้วบอกว่า อย่าเลย สู้เงินทุนเขาไม่ได้หรอก
