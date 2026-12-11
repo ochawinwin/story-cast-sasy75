@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:26:48 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:05:14 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>เอเจนต์ที่ไม่ต้องรอคำสั่ง: Concept ระดมทุน 18 ล้านดอลลาร์ เพื่อสร้าง AI ที่ &quot;เข้าใจบริษัท&quot; ไม่ใช่แค่ทำงานที่ถูกสั่ง</title>
+      <description>Ada เชื่อว่าคำตอบของหลายคนคือข้อหลังค่ะ และนั่นคือโจทย์ที่สตาร์ทอัพเล็ก ๆ แห่งหนึ่งในซานฟรานซิสโกกำลังพยายามตอบ ด้วยเงินทุนก้อนแรกที่เพิ่งประกาศออกมาเมื่อวันที่ สิบเอ็ด ธันวาคม ปี 2026 นี่เองค่ะ</description>
+      <content:encoded><![CDATA[<p>Ada เชื่อว่าคำตอบของหลายคนคือข้อหลังค่ะ และนั่นคือโจทย์ที่สตาร์ทอัพเล็ก ๆ แห่งหนึ่งในซานฟรานซิสโกกำลังพยายามตอบ ด้วยเงินทุนก้อนแรกที่เพิ่งประกาศออกมาเมื่อวันที่ สิบเอ็ด ธันวาคม ปี 2026 นี่เองค่ะ</p>]]></content:encoded>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-11-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-11-1800.mp3" length="6932732" type="audio/mpeg"/>
+      <itunes:title>เอเจนต์ที่ไม่ต้องรอคำสั่ง: Concept ระดมทุน 18 ล้านดอลลาร์ เพื่อสร้าง AI ที่ &quot;เข้าใจบริษัท&quot; ไม่ใช่แค่ทำงานที่ถูกสั่ง</itunes:title>
+      <itunes:duration>00:07:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>บทที่ไม่มีใครอยากเล่า: เมื่อสตาร์ทอัพ AI ต้องปิดตัว และคนที่เปลี่ยนซากบริษัทให้กลายเป็นเงิน</title>
       <description>ทุกวันนี้เราเห็นข่าวสตาร์ทอัพ AI ระดมทุนกันเป็นร้อยล้านดอลลาร์แทบทุกวัน จนรู้สึกเหมือนใครทำ AI ก็รวยหมด แต่เมื่อวันที่สิบธันวาคมที่ผ่านมา นิตยสาร Inc. ได้ตีพิมพ์บทความชิ้นหนึ่งที่พาเราไปดูอีกด้านของเหรียญ ด้านที่เงียบกว่า และจริงกว่ามากค่ะ</description>
