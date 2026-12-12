@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:26:22 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:44:23 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ตัวเลขห้าตัวตอนอายุ 42: งานวิจัยฟินแลนด์ที่ตามผู้ชาย 2,690 คนนานเกือบ 60 ปี</title>
+      <description>[curious] งานวิจัยนี้ชื่อว่า เฮลซิงกิ บิสซิเนสเมน สตัดี ค่ะ เริ่มต้นจากผู้ชายที่เกิดระหว่างปี หนึ่งพันเก้าร้อยสิบเก้า ถึง หนึ่งพันเก้าร้อยสามสิบสี่ และสุขภาพดีไม่มีโรคเรื้อรังตอนเข้าตรวจ…</description>
+      <content:encoded><![CDATA[<p>[curious] งานวิจัยนี้ชื่อว่า เฮลซิงกิ บิสซิเนสเมน สตัดี ค่ะ เริ่มต้นจากผู้ชายที่เกิดระหว่างปี หนึ่งพันเก้าร้อยสิบเก้า ถึง หนึ่งพันเก้าร้อยสามสิบสี่ และสุขภาพดีไม่มีโรคเรื้อรังตอนเข้าตรวจ…</p>]]></content:encoded>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-12-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-12-1800.mp3" length="5555974" type="audio/mpeg"/>
+      <itunes:title>ตัวเลขห้าตัวตอนอายุ 42: งานวิจัยฟินแลนด์ที่ตามผู้ชาย 2,690 คนนานเกือบ 60 ปี</itunes:title>
+      <itunes:duration>00:05:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ความตั้งใจแพ้ความรู้สึกเสมอ: งานวิจัยใหม่บอกว่านิสัยที่อยู่รอดคือนิสัยที่ &quot;ให้ประสบการณ์ดี&quot; ไม่ใช่นิสัยที่ &quot;ตั้งใจแรง&quot;</title>
       <description>วันนี้ Ada อยากเล่าเรื่องงานวิจัยที่เพิ่งถูกเผยแพร่เมื่อวันที่สิบเอ็ดธันวาคม สองพันยี่สิบหก นี้เองค่ะ เป็นงานที่ตั้งคำถามกับความเชื่อที่เราเกือบทุกคนยึดไว้ นั่นคือความเชื่อที่ว่า ถ้าเราตั้งใจมากพอ พฤติกรรมก็จะตามมาเอง</description>
