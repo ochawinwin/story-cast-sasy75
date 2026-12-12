@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:05:14 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:26:22 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ความตั้งใจแพ้ความรู้สึกเสมอ: งานวิจัยใหม่บอกว่านิสัยที่อยู่รอดคือนิสัยที่ &quot;ให้ประสบการณ์ดี&quot; ไม่ใช่นิสัยที่ &quot;ตั้งใจแรง&quot;</title>
+      <description>วันนี้ Ada อยากเล่าเรื่องงานวิจัยที่เพิ่งถูกเผยแพร่เมื่อวันที่สิบเอ็ดธันวาคม สองพันยี่สิบหก นี้เองค่ะ เป็นงานที่ตั้งคำถามกับความเชื่อที่เราเกือบทุกคนยึดไว้ นั่นคือความเชื่อที่ว่า ถ้าเราตั้งใจมากพอ พฤติกรรมก็จะตามมาเอง</description>
+      <content:encoded><![CDATA[<p>วันนี้ Ada อยากเล่าเรื่องงานวิจัยที่เพิ่งถูกเผยแพร่เมื่อวันที่สิบเอ็ดธันวาคม สองพันยี่สิบหก นี้เองค่ะ เป็นงานที่ตั้งคำถามกับความเชื่อที่เราเกือบทุกคนยึดไว้ นั่นคือความเชื่อที่ว่า ถ้าเราตั้งใจมากพอ พฤติกรรมก็จะตามมาเอง</p>]]></content:encoded>
+      <pubDate>Sat, 12 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-12-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-12-1015.mp3" length="6640996" type="audio/mpeg"/>
+      <itunes:title>ความตั้งใจแพ้ความรู้สึกเสมอ: งานวิจัยใหม่บอกว่านิสัยที่อยู่รอดคือนิสัยที่ &quot;ให้ประสบการณ์ดี&quot; ไม่ใช่นิสัยที่ &quot;ตั้งใจแรง&quot;</itunes:title>
+      <itunes:duration>00:06:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>เอเจนต์ที่ไม่ต้องรอคำสั่ง: Concept ระดมทุน 18 ล้านดอลลาร์ เพื่อสร้าง AI ที่ &quot;เข้าใจบริษัท&quot; ไม่ใช่แค่ทำงานที่ถูกสั่ง</title>
       <description>Ada เชื่อว่าคำตอบของหลายคนคือข้อหลังค่ะ และนั่นคือโจทย์ที่สตาร์ทอัพเล็ก ๆ แห่งหนึ่งในซานฟรานซิสโกกำลังพยายามตอบ ด้วยเงินทุนก้อนแรกที่เพิ่งประกาศออกมาเมื่อวันที่ สิบเอ็ด ธันวาคม ปี 2026 นี่เองค่ะ</description>
