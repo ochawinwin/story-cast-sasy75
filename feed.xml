@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:44:23 +0700</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:27:32 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>Razorpay: ถูกธนาคารปฏิเสธเกือบร้อยครั้ง สู่ระบบจ่ายเงินเบื้องหลังยูนิคอร์นอินเดียแทบทั้งประเทศ</title>
+      <description>เรื่องนี้กลับมาเป็นข่าวอีกครั้งเมื่อวานซืนค่ะ เมื่อวันที่ 12 ธันวาคม Telangana Today รายงานว่า Harshil Mathur ผู้ร่วมก่อตั้งและซีอีโอของ Razorpay ไปเล่าในพอดแคสต์ Fintech Leaders ว่า จากยูนิคอร์นราว 120 แห่งในอินเดียวันนี้ Razorpay…</description>
+      <content:encoded><![CDATA[<p>เรื่องนี้กลับมาเป็นข่าวอีกครั้งเมื่อวานซืนค่ะ เมื่อวันที่ 12 ธันวาคม Telangana Today รายงานว่า Harshil Mathur ผู้ร่วมก่อตั้งและซีอีโอของ Razorpay ไปเล่าในพอดแคสต์ Fintech Leaders ว่า จากยูนิคอร์นราว 120 แห่งในอินเดียวันนี้ Razorpay…</p>]]></content:encoded>
+      <pubDate>Sun, 13 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-13-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-13-1015.mp3" length="8385558" type="audio/mpeg"/>
+      <itunes:title>Razorpay: ถูกธนาคารปฏิเสธเกือบร้อยครั้ง สู่ระบบจ่ายเงินเบื้องหลังยูนิคอร์นอินเดียแทบทั้งประเทศ</itunes:title>
+      <itunes:duration>00:08:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ตัวเลขห้าตัวตอนอายุ 42: งานวิจัยฟินแลนด์ที่ตามผู้ชาย 2,690 คนนานเกือบ 60 ปี</title>
       <description>[curious] งานวิจัยนี้ชื่อว่า เฮลซิงกิ บิสซิเนสเมน สตัดี ค่ะ เริ่มต้นจากผู้ชายที่เกิดระหว่างปี หนึ่งพันเก้าร้อยสิบเก้า ถึง หนึ่งพันเก้าร้อยสามสิบสี่ และสุขภาพดีไม่มีโรคเรื้อรังตอนเข้าตรวจ…</description>
