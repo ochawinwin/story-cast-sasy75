@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:25:04 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:22:14 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>อีลอน มัสก์ กับ &quot;รายได้ระดับมหากาพย์&quot;: คำทำนายใหญ่ กับบทเรียนเล็ก ๆ ที่คนสร้างธุรกิจหยิบไปใช้ได้จริง</title>
+      <description>ต้นเดือนธันวาคม ปี 2026 อีลอน มัสก์ ซีอีโอของ Tesla และ SpaceX ไปนั่งคุยในรายการ The Tim Pool Show ของพอดแคสเตอร์ Tim Pool คลิปบนยูทูบใช้ชื่อว่า The Singularity is Here with Elon Musk ยาวราวเก้าสิบสี่นาที…</description>
+      <content:encoded><![CDATA[<p>ต้นเดือนธันวาคม ปี 2026 อีลอน มัสก์ ซีอีโอของ Tesla และ SpaceX ไปนั่งคุยในรายการ The Tim Pool Show ของพอดแคสเตอร์ Tim Pool คลิปบนยูทูบใช้ชื่อว่า The Singularity is Here with Elon Musk ยาวราวเก้าสิบสี่นาที…</p>]]></content:encoded>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-14-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-14-1800.mp3" length="7497394" type="audio/mpeg"/>
+      <itunes:title>อีลอน มัสก์ กับ &quot;รายได้ระดับมหากาพย์&quot;: คำทำนายใหญ่ กับบทเรียนเล็ก ๆ ที่คนสร้างธุรกิจหยิบไปใช้ได้จริง</itunes:title>
+      <itunes:duration>00:07:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>จากโต๊ะกินข้าวในอพาร์ตเมนต์เล็ก ๆ สู่ 3.75 พันล้านดอลลาร์: Rogo สตาร์ทอัพที่อดีตนักวาณิชธนกิจสร้าง AI มาทำงานที่ตัวเองเคยเกลียด</title>
       <description>[curious] แต่ที่โต๊ะกินข้าวในห้องเดียวกันนั้น มีชายหนุ่มคนหนึ่งเพิ่งตัดสินใจเสี่ยงครั้งใหญ่ เขาชื่อ Gabriel Stengel หรือ Gabe ค่ะ เขาเพิ่งลาออกจาก Lazard หนึ่งในบริษัทที่ปรึกษาด้านดีลที่มีชื่อเสียงที่สุดในโลก…</description>
