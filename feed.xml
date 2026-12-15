@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:22:14 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:03:36 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ร้านอาหาร 4,200 สาขากับคำถามเดิมทุกเช้าว่า “วันนี้ต้องเตรียมเท่าไหร่”: Chipotle ให้ AI ช่วยตอบ แล้วเร่งใช้ทั่วประเทศเร็วกว่าแผน</title>
+      <description>เมื่อวันที่ 14 ธันวาคม 2026 Chipotle Mexican Grill เชนร้านอาหารเม็กซิกันที่มีมากกว่า 4,200 สาขา และพนักงานเกือบ 140,000 คน ประกาศว่าได้นำเครื่องมือ AI ชื่อ Cook to Needs ไปใช้ทั่วสหรัฐอเมริกาแล้วในเดือนนี้ และในวันเดียวกันก็เปิดตัว Graham…</description>
+      <content:encoded><![CDATA[<p>เมื่อวันที่ 14 ธันวาคม 2026 Chipotle Mexican Grill เชนร้านอาหารเม็กซิกันที่มีมากกว่า 4,200 สาขา และพนักงานเกือบ 140,000 คน ประกาศว่าได้นำเครื่องมือ AI ชื่อ Cook to Needs ไปใช้ทั่วสหรัฐอเมริกาแล้วในเดือนนี้ และในวันเดียวกันก็เปิดตัว Graham…</p>]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-15-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-15-1015.mp3" length="7056837" type="audio/mpeg"/>
+      <itunes:title>ร้านอาหาร 4,200 สาขากับคำถามเดิมทุกเช้าว่า “วันนี้ต้องเตรียมเท่าไหร่”: Chipotle ให้ AI ช่วยตอบ แล้วเร่งใช้ทั่วประเทศเร็วกว่าแผน</itunes:title>
+      <itunes:duration>00:07:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>อีลอน มัสก์ กับ &quot;รายได้ระดับมหากาพย์&quot;: คำทำนายใหญ่ กับบทเรียนเล็ก ๆ ที่คนสร้างธุรกิจหยิบไปใช้ได้จริง</title>
       <description>ต้นเดือนธันวาคม ปี 2026 อีลอน มัสก์ ซีอีโอของ Tesla และ SpaceX ไปนั่งคุยในรายการ The Tim Pool Show ของพอดแคสเตอร์ Tim Pool คลิปบนยูทูบใช้ชื่อว่า The Singularity is Here with Elon Musk ยาวราวเก้าสิบสี่นาที…</description>
