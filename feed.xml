@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:28:29 +0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:13:08 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>The Infinity Machine: หนังสือธุรกิจแห่งปี 2026 กับชายผู้ไล่ล่า &quot;เครื่องจักรอนันต์&quot; — บทเรียนจากชีวิต Demis Hassabis แห่ง DeepMind</title>
+      <description>ช่วงต้นเดือนธันวาคม สองพันยี่สิบหก หนังสือพิมพ์ไฟแนนเชียลไทมส์ ร่วมกับสแตนดาร์ดชาร์เตอร์ด ประกาศรางวัลหนังสือธุรกิจแห่งปี ผู้ชนะคือ The Infinity Machine ซึ่งเล่าเรื่องของ Demis Hassabis กับ DeepMind และการไล่ล่าซูเปอร์อินเทลลิเจนซ์…</description>
+      <content:encoded><![CDATA[<p>ช่วงต้นเดือนธันวาคม สองพันยี่สิบหก หนังสือพิมพ์ไฟแนนเชียลไทมส์ ร่วมกับสแตนดาร์ดชาร์เตอร์ด ประกาศรางวัลหนังสือธุรกิจแห่งปี ผู้ชนะคือ The Infinity Machine ซึ่งเล่าเรื่องของ Demis Hassabis กับ DeepMind และการไล่ล่าซูเปอร์อินเทลลิเจนซ์…</p>]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-16-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-16-1800.mp3" length="7861019" type="audio/mpeg"/>
+      <itunes:title>The Infinity Machine: หนังสือธุรกิจแห่งปี 2026 กับชายผู้ไล่ล่า &quot;เครื่องจักรอนันต์&quot; — บทเรียนจากชีวิต Demis Hassabis แห่ง DeepMind</itunes:title>
+      <itunes:duration>00:08:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ซื้อวัว 50 ตัวทั้งที่เลี้ยงวัวไม่เป็น: Country Delight จากความผิดพลาดที่เผาเงินไป 70 เปอร์เซ็นต์ สู่แบรนด์นมส่งถึงบ้านที่ Temasek เพิ่งเติมเงินอีก 25 ล้านดอลลาร์</title>
       <description>[curious] ลองนึกภาพตามนะคะ ในหลายเมืองของอินเดีย นมที่มาส่งหน้าบ้านทุกเช้าเป็นเรื่องคุ้นเคยมาหลายชั่วอายุคน แต่คนส่วนใหญ่ไม่รู้เลยว่านมขวดนั้นรีดมาเมื่อไหร่ ผสมนมผงหรือเปล่า หรือเก็บรักษามาแบบไหน และสิ่งที่ทำให้ Ada ประหลาดใจที่สุด…</description>
