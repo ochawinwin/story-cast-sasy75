@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:07:12 +0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:28:29 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ซื้อวัว 50 ตัวทั้งที่เลี้ยงวัวไม่เป็น: Country Delight จากความผิดพลาดที่เผาเงินไป 70 เปอร์เซ็นต์ สู่แบรนด์นมส่งถึงบ้านที่ Temasek เพิ่งเติมเงินอีก 25 ล้านดอลลาร์</title>
+      <description>[curious] ลองนึกภาพตามนะคะ ในหลายเมืองของอินเดีย นมที่มาส่งหน้าบ้านทุกเช้าเป็นเรื่องคุ้นเคยมาหลายชั่วอายุคน แต่คนส่วนใหญ่ไม่รู้เลยว่านมขวดนั้นรีดมาเมื่อไหร่ ผสมนมผงหรือเปล่า หรือเก็บรักษามาแบบไหน และสิ่งที่ทำให้ Ada ประหลาดใจที่สุด…</description>
+      <content:encoded><![CDATA[<p>[curious] ลองนึกภาพตามนะคะ ในหลายเมืองของอินเดีย นมที่มาส่งหน้าบ้านทุกเช้าเป็นเรื่องคุ้นเคยมาหลายชั่วอายุคน แต่คนส่วนใหญ่ไม่รู้เลยว่านมขวดนั้นรีดมาเมื่อไหร่ ผสมนมผงหรือเปล่า หรือเก็บรักษามาแบบไหน และสิ่งที่ทำให้ Ada ประหลาดใจที่สุด…</p>]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-16-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-16-1015.mp3" length="7366991" type="audio/mpeg"/>
+      <itunes:title>ซื้อวัว 50 ตัวทั้งที่เลี้ยงวัวไม่เป็น: Country Delight จากความผิดพลาดที่เผาเงินไป 70 เปอร์เซ็นต์ สู่แบรนด์นมส่งถึงบ้านที่ Temasek เพิ่งเติมเงินอีก 25 ล้านดอลลาร์</itunes:title>
+      <itunes:duration>00:07:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>นาฬิกา 24 ชั่วโมงของสมอง: ทำไมการนอนอย่างเดียวไม่พอ ถ้ากลางวันเราไม่ขยับ</title>
       <description>เรื่องนี้เริ่มจากทีมนักวิจัยที่นำโดย Sam Vidil จาก Université Paris Cité ในฝรั่งเศส งานของพวกเขาตีพิมพ์ออนไลน์เมื่อวันที่ สิบแปด พฤศจิกายน สองพันยี่สิบหก และสื่อสุขภาพอย่าง Medscape หยิบมารายงานเมื่อต้นเดือนธันวาคม…</description>
