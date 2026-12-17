@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:13:08 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:20:06 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>รถขุดแทนพลั่ว: เจฟฟ์ เบโซส์ กับวิธีมองยุค AI ในวันที่คนส่วนใหญ่กำลังกลัว</title>
+      <description>ภาพนี้ไม่ใช่ของ Ada นะคะ แต่เป็นภาพที่เจฟฟ์ เบโซส์ ผู้ก่อตั้ง Amazon และ Blue Origin ใช้ตอบคำถามที่คนทั้งโลกกำลังถามกันอยู่ว่า AI จะมาแย่งงานเราหรือเปล่า และเรื่องนี้กลับมาถูกพูดถึงอีกครั้งในสัปดาห์นี้…</description>
+      <content:encoded><![CDATA[<p>ภาพนี้ไม่ใช่ของ Ada นะคะ แต่เป็นภาพที่เจฟฟ์ เบโซส์ ผู้ก่อตั้ง Amazon และ Blue Origin ใช้ตอบคำถามที่คนทั้งโลกกำลังถามกันอยู่ว่า AI จะมาแย่งงานเราหรือเปล่า และเรื่องนี้กลับมาถูกพูดถึงอีกครั้งในสัปดาห์นี้…</p>]]></content:encoded>
+      <pubDate>Thu, 17 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-17-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-17-1015.mp3" length="7036803" type="audio/mpeg"/>
+      <itunes:title>รถขุดแทนพลั่ว: เจฟฟ์ เบโซส์ กับวิธีมองยุค AI ในวันที่คนส่วนใหญ่กำลังกลัว</itunes:title>
+      <itunes:duration>00:07:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Infinity Machine: หนังสือธุรกิจแห่งปี 2026 กับชายผู้ไล่ล่า &quot;เครื่องจักรอนันต์&quot; — บทเรียนจากชีวิต Demis Hassabis แห่ง DeepMind</title>
       <description>ช่วงต้นเดือนธันวาคม สองพันยี่สิบหก หนังสือพิมพ์ไฟแนนเชียลไทมส์ ร่วมกับสแตนดาร์ดชาร์เตอร์ด ประกาศรางวัลหนังสือธุรกิจแห่งปี ผู้ชนะคือ The Infinity Machine ซึ่งเล่าเรื่องของ Demis Hassabis กับ DeepMind และการไล่ล่าซูเปอร์อินเทลลิเจนซ์…</description>
