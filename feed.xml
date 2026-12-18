@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:09:01 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:27:04 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>อย่าดื่มสมูทตี้ฟรี: ประสาทวิทยาของนิสัยที่อยู่รอด และทำไมการรอวันที่ 1 มกราคมถึงมักล้มเหลว</title>
+      <description>[curious] ทีนี้ลองนึกต่อว่า วันพุธงานยุ่งมาก ฝนก็ตก เหนื่อยก็เหนื่อย คุณเลยตัดสินใจโดดยิมหนึ่งวัน แต่ระหว่างทางกลับบ้านก็เดินผ่านร้านเดิม แล้วคิดในใจว่า วันนี้ทำงานหนักแล้ว ขอซื้อสมูทตี้แก้วนั้นปลอบใจตัวเองหน่อยละกัน…</description>
+      <content:encoded><![CDATA[<p>[curious] ทีนี้ลองนึกต่อว่า วันพุธงานยุ่งมาก ฝนก็ตก เหนื่อยก็เหนื่อย คุณเลยตัดสินใจโดดยิมหนึ่งวัน แต่ระหว่างทางกลับบ้านก็เดินผ่านร้านเดิม แล้วคิดในใจว่า วันนี้ทำงานหนักแล้ว ขอซื้อสมูทตี้แก้วนั้นปลอบใจตัวเองหน่อยละกัน…</p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-18-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-18-1015.mp3" length="8701953" type="audio/mpeg"/>
+      <itunes:title>อย่าดื่มสมูทตี้ฟรี: ประสาทวิทยาของนิสัยที่อยู่รอด และทำไมการรอวันที่ 1 มกราคมถึงมักล้มเหลว</itunes:title>
+      <itunes:duration>00:09:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Ramp มูลค่า 78,000 ล้านดอลลาร์: บริษัทบัตรที่อยากให้ลูกค้า &quot;ใช้เงินน้อยลง&quot; กับบทเรียนการเผาค่า AI 1.5 ล้านดอลลาร์ในสัปดาห์เดียว</title>
       <description>เมื่อวันที่สิบหกธันวาคม สองพันยี่สิบหก ที่ผ่านมา บริษัทชื่อแรมป์จากนิวยอร์กประกาศระดมทุนสามพันล้านดอลลาร์ ที่มูลค่าบริษัทเจ็ดหมื่นแปดพันล้านดอลลาร์ นำโดยโคทู แมเนจเมนต์ และมีไธรฟ์ แคปิตอล ฟาวเดอร์ส ฟันด์ และทีพีจี ร่วมนำด้วย…</description>
