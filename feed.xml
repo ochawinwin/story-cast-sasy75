@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:27:04 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:21:25 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ญี่ปุ่นขึ้นดอกเบี้ยสูงสุดในรอบ 31 ปี แต่ทำไมเงินเยนแทบไม่ขยับ: บทเรียนการเงินและการลงทุนจากวันที่ยุค &quot;เงินฟรี&quot; ของโลกปิดฉาก</title>
+      <description>[curious] ลองนึกภาพร้านสะดวกซื้อลอว์สันในญี่ปุ่นช่วงใกล้คริสต์มาสปีนี้ดูนะคะ แทนที่คนญี่ปุ่นจะซื้อเค้กคริสต์มาสปอนด์ใหญ่ ๆ เหมือนเมื่อก่อน ปีนี้ลอว์สันบอกกับสำนักข่าวเอเอฟพีว่าทางร้านต้องเพิ่มไลน์เค้กคริสต์มาสขนาดเล็กลงเป็นสองเท่า…</description>
+      <content:encoded><![CDATA[<p>[curious] ลองนึกภาพร้านสะดวกซื้อลอว์สันในญี่ปุ่นช่วงใกล้คริสต์มาสปีนี้ดูนะคะ แทนที่คนญี่ปุ่นจะซื้อเค้กคริสต์มาสปอนด์ใหญ่ ๆ เหมือนเมื่อก่อน ปีนี้ลอว์สันบอกกับสำนักข่าวเอเอฟพีว่าทางร้านต้องเพิ่มไลน์เค้กคริสต์มาสขนาดเล็กลงเป็นสองเท่า…</p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-18-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-18-1800.mp3" length="9302978" type="audio/mpeg"/>
+      <itunes:title>ญี่ปุ่นขึ้นดอกเบี้ยสูงสุดในรอบ 31 ปี แต่ทำไมเงินเยนแทบไม่ขยับ: บทเรียนการเงินและการลงทุนจากวันที่ยุค &quot;เงินฟรี&quot; ของโลกปิดฉาก</itunes:title>
+      <itunes:duration>00:09:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>อย่าดื่มสมูทตี้ฟรี: ประสาทวิทยาของนิสัยที่อยู่รอด และทำไมการรอวันที่ 1 มกราคมถึงมักล้มเหลว</title>
       <description>[curious] ทีนี้ลองนึกต่อว่า วันพุธงานยุ่งมาก ฝนก็ตก เหนื่อยก็เหนื่อย คุณเลยตัดสินใจโดดยิมหนึ่งวัน แต่ระหว่างทางกลับบ้านก็เดินผ่านร้านเดิม แล้วคิดในใจว่า วันนี้ทำงานหนักแล้ว ขอซื้อสมูทตี้แก้วนั้นปลอบใจตัวเองหน่อยละกัน…</description>
