@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:23:08 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:05:23 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ดัมเบลกับสมอง: ทำไมการยกเวทสัปดาห์ละสองครั้งถึงช่วยปกป้องเนื้อสมองในแบบที่การเดินอย่างเดียวอาจทำไม่ได้</title>
+      <description>[curious] แต่เมื่อวันที่ 17 ธันวาคม 2026 ที่ผ่านมา มีบทสัมภาษณ์ชิ้นหนึ่งใน Washington Post ที่ทำให้วงการสุขภาพและคนรักการออกกำลังกายหันกลับมามอง ดัมเบล ด้วยสายตาที่เปลี่ยนไปค่ะ นักข่าวสายสุขภาพ Gretchen Reynolds ได้ไปพูดคุยกับศาสตราจารย์…
+แหล่งที่มา: The Spokesman-Review / Washington Post (17 ธ.ค. 2026) https://www.spokesman.com/stories/2026/dec/17/strength-training-vs-walking-one-has-a-surprising-/ | PubMed — Alzheimer&#x27;s &amp; Dementia (Liu-Ambrose et al., 2026, NCT02669394) https://pubmed.ncbi.nlm.nih.gov/41795685/ | aSweatLife (17 ธ.ค. 2026) https://asweatlife.com/2026/12/resistance-training-brain-trial/</description>
+      <content:encoded><![CDATA[<p>[curious] แต่เมื่อวันที่ 17 ธันวาคม 2026 ที่ผ่านมา มีบทสัมภาษณ์ชิ้นหนึ่งใน Washington Post ที่ทำให้วงการสุขภาพและคนรักการออกกำลังกายหันกลับมามอง ดัมเบล ด้วยสายตาที่เปลี่ยนไปค่ะ นักข่าวสายสุขภาพ Gretchen Reynolds ได้ไปพูดคุยกับศาสตราจารย์…</p><p>แหล่งที่มา:</p><ul><li><a href="https://www.spokesman.com/stories/2026/dec/17/strength-training-vs-walking-one-has-a-surprising-/">The Spokesman-Review / Washington Post (17 ธ.ค. 2026)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/41795685/">PubMed — Alzheimer&#x27;s &amp; Dementia (Liu-Ambrose et al., 2026, NCT02669394)</a></li><li><a href="https://asweatlife.com/2026/12/resistance-training-brain-trial/">aSweatLife (17 ธ.ค. 2026)</a></li></ul>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-19-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-19-1800.mp3" length="9331399" type="audio/mpeg"/>
+      <itunes:title>ดัมเบลกับสมอง: ทำไมการยกเวทสัปดาห์ละสองครั้งถึงช่วยปกป้องเนื้อสมองในแบบที่การเดินอย่างเดียวอาจทำไม่ได้</itunes:title>
+      <itunes:duration>00:09:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>จากเงินเก็บสี่พันดอลลาร์สิงคโปร์ที่ต้องอดข้าวกลางวันเติมน้ำมัน สู่ LionsBot หุ่นยนต์ทำความสะอาดแห่งสิงคโปร์ที่เพิ่งระดมทุน 84.4 ล้านดอลลาร์บุกโลก Physical AI</title>
       <description>[excited] บริษัทนี้ชื่อว่า ไลออนส์บอต อินเตอร์เนชั่นแนล ค่ะ เมื่อวานนี้พวกเขาเพิ่งประกาศปิดรอบระดมทุน ซีรีส์ บีทู มูลค่าแปดสิบสี่จุดสี่ล้านดอลลาร์สหรัฐ โดยมีผู้สนับสนุนรายใหญ่ระดับโลกอย่าง ฟรอยเดนแบร์ก กรุ๊ป…</description>
