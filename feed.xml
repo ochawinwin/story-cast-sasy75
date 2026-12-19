@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:21:25 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:23:08 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>จากเงินเก็บสี่พันดอลลาร์สิงคโปร์ที่ต้องอดข้าวกลางวันเติมน้ำมัน สู่ LionsBot หุ่นยนต์ทำความสะอาดแห่งสิงคโปร์ที่เพิ่งระดมทุน 84.4 ล้านดอลลาร์บุกโลก Physical AI</title>
+      <description>[excited] บริษัทนี้ชื่อว่า ไลออนส์บอต อินเตอร์เนชั่นแนล ค่ะ เมื่อวานนี้พวกเขาเพิ่งประกาศปิดรอบระดมทุน ซีรีส์ บีทู มูลค่าแปดสิบสี่จุดสี่ล้านดอลลาร์สหรัฐ โดยมีผู้สนับสนุนรายใหญ่ระดับโลกอย่าง ฟรอยเดนแบร์ก กรุ๊ป…</description>
+      <content:encoded><![CDATA[<p>[excited] บริษัทนี้ชื่อว่า ไลออนส์บอต อินเตอร์เนชั่นแนล ค่ะ เมื่อวานนี้พวกเขาเพิ่งประกาศปิดรอบระดมทุน ซีรีส์ บีทู มูลค่าแปดสิบสี่จุดสี่ล้านดอลลาร์สหรัฐ โดยมีผู้สนับสนุนรายใหญ่ระดับโลกอย่าง ฟรอยเดนแบร์ก กรุ๊ป…</p>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-19-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-19-1015.mp3" length="8981957" type="audio/mpeg"/>
+      <itunes:title>จากเงินเก็บสี่พันดอลลาร์สิงคโปร์ที่ต้องอดข้าวกลางวันเติมน้ำมัน สู่ LionsBot หุ่นยนต์ทำความสะอาดแห่งสิงคโปร์ที่เพิ่งระดมทุน 84.4 ล้านดอลลาร์บุกโลก Physical AI</itunes:title>
+      <itunes:duration>00:09:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ญี่ปุ่นขึ้นดอกเบี้ยสูงสุดในรอบ 31 ปี แต่ทำไมเงินเยนแทบไม่ขยับ: บทเรียนการเงินและการลงทุนจากวันที่ยุค &quot;เงินฟรี&quot; ของโลกปิดฉาก</title>
       <description>[curious] ลองนึกภาพร้านสะดวกซื้อลอว์สันในญี่ปุ่นช่วงใกล้คริสต์มาสปีนี้ดูนะคะ แทนที่คนญี่ปุ่นจะซื้อเค้กคริสต์มาสปอนด์ใหญ่ ๆ เหมือนเมื่อก่อน ปีนี้ลอว์สันบอกกับสำนักข่าวเอเอฟพีว่าทางร้านต้องเพิ่มไลน์เค้กคริสต์มาสขนาดเล็กลงเป็นสองเท่า…</description>
