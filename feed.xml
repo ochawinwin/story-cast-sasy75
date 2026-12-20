@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:21:22 +0700</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:08:58 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>The Nvidia Way: จากวันเกือบล้มละลายเพราะสัญญาเซก้า สู่ระบบบริหาร &quot;สัญญาณอ่อน&quot; ของเจนเซน หวง</title>
+      <description>เย็นวันนี้ Ada อยากพาคุณผู้ฟังย้อนกลับไปที่ย่านอากิฮาบาระในกรุงโตเกียวเมื่อเดือนกรกฎาคม ปี 2026 ที่ผ่านมา มีงานเล็ก ๆ งานหนึ่งจัดขึ้นเพื่อระลึกถึงมิตรภาพระหว่างสองบริษัทเทคโนโลยี และในเดือนกันยายน 2026 ชายวัย 86 ปีที่ชื่อ โชอิจิโระ…</description>
+      <content:encoded><![CDATA[<p>เย็นวันนี้ Ada อยากพาคุณผู้ฟังย้อนกลับไปที่ย่านอากิฮาบาระในกรุงโตเกียวเมื่อเดือนกรกฎาคม ปี 2026 ที่ผ่านมา มีงานเล็ก ๆ งานหนึ่งจัดขึ้นเพื่อระลึกถึงมิตรภาพระหว่างสองบริษัทเทคโนโลยี และในเดือนกันยายน 2026 ชายวัย 86 ปีที่ชื่อ โชอิจิโระ…</p>]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-20-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-20-1800.mp3" length="8624630" type="audio/mpeg"/>
+      <itunes:title>The Nvidia Way: จากวันเกือบล้มละลายเพราะสัญญาเซก้า สู่ระบบบริหาร &quot;สัญญาณอ่อน&quot; ของเจนเซน หวง</itunes:title>
+      <itunes:duration>00:08:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Databricks มูลค่า 2.36 แสนล้านดอลลาร์ กับความลับที่ว่าทำไม AI เก่งแค่ไหนก็ยังแพ้ถ้าไม่เข้าใจบริบทบริษัท</title>
       <description>[curious] เช้าวันอาทิตย์แบบนี้ ลองนึกภาพตามดูนะคะว่า ถ้ามีกลุ่มอาจารย์และนักวิจัยมหาวิทยาลัยเจ็ดคน นั่งทำซอฟต์แวร์โอเพนซอร์สอยู่ในห้องแล็บ แล้วตอนแรกพวกเขาแทบไม่ได้อยากตั้งบริษัทด้วยซ้ำ แค่ตั้งใจอยากให้คนเอาเครื่องมือไปใช้ฟรีๆ…</description>
