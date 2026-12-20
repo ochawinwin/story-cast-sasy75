@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:05:23 +0700</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:21:22 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>Databricks มูลค่า 2.36 แสนล้านดอลลาร์ กับความลับที่ว่าทำไม AI เก่งแค่ไหนก็ยังแพ้ถ้าไม่เข้าใจบริบทบริษัท</title>
+      <description>[curious] เช้าวันอาทิตย์แบบนี้ ลองนึกภาพตามดูนะคะว่า ถ้ามีกลุ่มอาจารย์และนักวิจัยมหาวิทยาลัยเจ็ดคน นั่งทำซอฟต์แวร์โอเพนซอร์สอยู่ในห้องแล็บ แล้วตอนแรกพวกเขาแทบไม่ได้อยากตั้งบริษัทด้วยซ้ำ แค่ตั้งใจอยากให้คนเอาเครื่องมือไปใช้ฟรีๆ…</description>
+      <content:encoded><![CDATA[<p>[curious] เช้าวันอาทิตย์แบบนี้ ลองนึกภาพตามดูนะคะว่า ถ้ามีกลุ่มอาจารย์และนักวิจัยมหาวิทยาลัยเจ็ดคน นั่งทำซอฟต์แวร์โอเพนซอร์สอยู่ในห้องแล็บ แล้วตอนแรกพวกเขาแทบไม่ได้อยากตั้งบริษัทด้วยซ้ำ แค่ตั้งใจอยากให้คนเอาเครื่องมือไปใช้ฟรีๆ…</p>]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-20-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-20-1015.mp3" length="6315441" type="audio/mpeg"/>
+      <itunes:title>Databricks มูลค่า 2.36 แสนล้านดอลลาร์ กับความลับที่ว่าทำไม AI เก่งแค่ไหนก็ยังแพ้ถ้าไม่เข้าใจบริบทบริษัท</itunes:title>
+      <itunes:duration>00:07:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ดัมเบลกับสมอง: ทำไมการยกเวทสัปดาห์ละสองครั้งถึงช่วยปกป้องเนื้อสมองในแบบที่การเดินอย่างเดียวอาจทำไม่ได้</title>
       <description>[curious] แต่เมื่อวันที่ 17 ธันวาคม 2026 ที่ผ่านมา มีบทสัมภาษณ์ชิ้นหนึ่งใน Washington Post ที่ทำให้วงการสุขภาพและคนรักการออกกำลังกายหันกลับมามอง ดัมเบล ด้วยสายตาที่เปลี่ยนไปค่ะ นักข่าวสายสุขภาพ Gretchen Reynolds ได้ไปพูดคุยกับศาสตราจารย์…
