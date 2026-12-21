@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:08:58 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:28:05 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>งบสร้าง AI พุ่ง 6 ล้านล้านดอลลาร์ แต่ทำไมมีแค่ 26 บริษัทใน S&amp;P 500 ที่ทำเงินได้จริง</title>
+      <description>[curious] ลองนึกภาพตัวเลขหนึ่งตัวเลขดูนะคะ ภายในเวลาแค่หนึ่งปี ตัวเลขคาดการณ์เงินลงทุนด้านโครงสร้างพื้นฐานเอไอของบริษัทยักษ์ใหญ่ระดับโลกอย่าง Alphabet, Meta, Microsoft, Amazon, Oracle, Tencent และ Alibaba…</description>
+      <content:encoded><![CDATA[<p>[curious] ลองนึกภาพตัวเลขหนึ่งตัวเลขดูนะคะ ภายในเวลาแค่หนึ่งปี ตัวเลขคาดการณ์เงินลงทุนด้านโครงสร้างพื้นฐานเอไอของบริษัทยักษ์ใหญ่ระดับโลกอย่าง Alphabet, Meta, Microsoft, Amazon, Oracle, Tencent และ Alibaba…</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-21-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-21-1015.mp3" length="6714258" type="audio/mpeg"/>
+      <itunes:title>งบสร้าง AI พุ่ง 6 ล้านล้านดอลลาร์ แต่ทำไมมีแค่ 26 บริษัทใน S&amp;P 500 ที่ทำเงินได้จริง</itunes:title>
+      <itunes:duration>00:08:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Nvidia Way: จากวันเกือบล้มละลายเพราะสัญญาเซก้า สู่ระบบบริหาร &quot;สัญญาณอ่อน&quot; ของเจนเซน หวง</title>
       <description>เย็นวันนี้ Ada อยากพาคุณผู้ฟังย้อนกลับไปที่ย่านอากิฮาบาระในกรุงโตเกียวเมื่อเดือนกรกฎาคม ปี 2026 ที่ผ่านมา มีงานเล็ก ๆ งานหนึ่งจัดขึ้นเพื่อระลึกถึงมิตรภาพระหว่างสองบริษัทเทคโนโลยี และในเดือนกันยายน 2026 ชายวัย 86 ปีที่ชื่อ โชอิจิโระ…</description>
