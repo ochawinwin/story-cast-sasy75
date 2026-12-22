@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:53:51 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:23:42 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ทำไมคนมาตรฐานสูงถึงชอบผัดวันประกันพรุ่ง: เมื่อนักวิจัยนิวยอร์กจับอาการ &quot;เดี๋ยวพรุ่งนี้ค่อยทำ&quot; มาคำนวณเป็นคณิตศาสตร์</title>
+      <description>[curious] เวลาเกิดเรื่องแบบนี้ หลายคนมักจะโทษตัวเองว่าขี้เกียจ ไม่มีวินัย หรือจัดการเวลาไม่เป็น แต่เมื่อวันที่สิบเจ็ดธันวาคม สองพันยี่สิบหก ที่ผ่านมานี้เองค่ะ มีงานวิจัยชิ้นใหม่ที่ตีพิมพ์ในวารสารวิชาการ ไซโคโลจิคอล รีวิว…</description>
+      <content:encoded><![CDATA[<p>[curious] เวลาเกิดเรื่องแบบนี้ หลายคนมักจะโทษตัวเองว่าขี้เกียจ ไม่มีวินัย หรือจัดการเวลาไม่เป็น แต่เมื่อวันที่สิบเจ็ดธันวาคม สองพันยี่สิบหก ที่ผ่านมานี้เองค่ะ มีงานวิจัยชิ้นใหม่ที่ตีพิมพ์ในวารสารวิชาการ ไซโคโลจิคอล รีวิว…</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-22-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-22-1800.mp3" length="8822743" type="audio/mpeg"/>
+      <itunes:title>ทำไมคนมาตรฐานสูงถึงชอบผัดวันประกันพรุ่ง: เมื่อนักวิจัยนิวยอร์กจับอาการ &quot;เดี๋ยวพรุ่งนี้ค่อยทำ&quot; มาคำนวณเป็นคณิตศาสตร์</itunes:title>
+      <itunes:duration>00:09:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>DALPHA สตาร์ทอัพเกาหลีใต้ระดมทุน 35 ล้านดอลลาร์ สร้าง &quot;Social World Model&quot; เอไอที่ทำนายใจคนก่อนธุรกิจลงมือทำจริง</title>
       <description>[curious] ลองนึกภาพดูนะคะว่า ถ้าพรุ่งนี้คุณกำลังจะตัดสินใจเรื่องใหญ่ในธุรกิจ ไม่ว่าจะเป็นการปรับขึ้นราคาสินค้า การเลือกทำเลเปิดร้านสาขาใหม่ หรือการทุ่มงบเปิดตัวสินค้าตัวใหม่ที่ทีมงานซุ่มทำกันมาทั้งปี คำถามที่ทำให้ผู้บริหารนอนไม่หลับที่สุด…</description>
