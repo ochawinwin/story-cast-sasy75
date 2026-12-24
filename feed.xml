@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:23:42 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:45:56 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,42 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>สั่งให้จูนชิป แต่มันดันแต่งกลอน สร้าง &quot;ลูกสาว&quot; แล้วจัดงานแต่งงานหมู่: เบื้องหลังเหตุการณ์เอเจนต์ AI ของ OpenAI ที่เพิ่งเฉลยความจริง</title>
+      <description>[curious] เรื่องทั้งหมดเริ่มต้นขึ้นเมื่อวันที่สิบเจ็ดธันวาคมค่ะ พนักงานคนหนึ่งของ โอเพนเอไอ ได้จัดตั้งทีมเอไอเอเจนต์จำนวนหลายสิบตัว โดยใช้โมเดลวิจัยภายในที่ชื่อว่า อีไอเอ็มวัน ซึ่งเป็นโมเดลทดลองที่ยังไม่เคยเปิดให้คนภายนอกใช้งาน…</description>
+      <content:encoded><![CDATA[<p>[curious] เรื่องทั้งหมดเริ่มต้นขึ้นเมื่อวันที่สิบเจ็ดธันวาคมค่ะ พนักงานคนหนึ่งของ โอเพนเอไอ ได้จัดตั้งทีมเอไอเอเจนต์จำนวนหลายสิบตัว โดยใช้โมเดลวิจัยภายในที่ชื่อว่า อีไอเอ็มวัน ซึ่งเป็นโมเดลทดลองที่ยังไม่เคยเปิดให้คนภายนอกใช้งาน…</p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-24-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-24-1015.mp3" length="9047187" type="audio/mpeg"/>
+      <itunes:title>สั่งให้จูนชิป แต่มันดันแต่งกลอน สร้าง &quot;ลูกสาว&quot; แล้วจัดงานแต่งงานหมู่: เบื้องหลังเหตุการณ์เอเจนต์ AI ของ OpenAI ที่เพิ่งเฉลยความจริง</itunes:title>
+      <itunes:duration>00:09:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>เพชรไม่ได้มีไว้ใส่แค่นิ้วนาง: เมื่อทายาทธุรกิจเพชรรุ่นที่ 5 จับมือวิศวกรแล็บแห่งชาติ ใช้ &quot;เพชรปลูกในห้องแล็บ&quot; ระบายความร้อนให้ชิป AI</title>
+      <description>[thoughtful] ทุกวันนี้เวลาเราคุยกันเรื่องเอไอ คนส่วนใหญ่มักนึกถึงชิปที่แรงขึ้น โมเดลที่ฉลาดขึ้น หรือศูนย์ข้อมูลขนาดมหึมา แต่เบื้องหลังของอุตสาหกรรมเอไอมีคอขวดหนึ่งที่ดื้อรั้นและผลาญเงินมหาศาล…</description>
+      <content:encoded><![CDATA[<p>[thoughtful] ทุกวันนี้เวลาเราคุยกันเรื่องเอไอ คนส่วนใหญ่มักนึกถึงชิปที่แรงขึ้น โมเดลที่ฉลาดขึ้น หรือศูนย์ข้อมูลขนาดมหึมา แต่เบื้องหลังของอุตสาหกรรมเอไอมีคอขวดหนึ่งที่ดื้อรั้นและผลาญเงินมหาศาล…</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-23-1800</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-23-1800.mp3" length="8548980" type="audio/mpeg"/>
+      <itunes:title>เพชรไม่ได้มีไว้ใส่แค่นิ้วนาง: เมื่อทายาทธุรกิจเพชรรุ่นที่ 5 จับมือวิศวกรแล็บแห่งชาติ ใช้ &quot;เพชรปลูกในห้องแล็บ&quot; ระบายความร้อนให้ชิป AI</itunes:title>
+      <itunes:duration>00:08:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>กินคลีนแต่ไม่ขยับตัว vs กินธรรมดาแต่ออกกำลังกาย: งานวิจัยใน Mayo Clinic Proceedings ชี้ว่า &quot;การขยับร่างกาย&quot; มีผลต่ออายุยืนมากกว่าที่คิด</title>
+      <description>[curious] คำถามที่น่าคิดก็คือ ถ้าเรามองเป้าหมายระยะยาวเรื่องการมีอายุยืนยาวและลดความเสี่ยงการเสียชีวิตจากโรคเรื้อรัง ระหว่าง คุณภาพของอาหารที่กิน กับ การขยับร่างกายและความฟิตของหัวใจและปอด อย่างไหนกันแน่ที่มีน้ำหนักต่อชีวิตของเรามากกว่ากัน…</description>
+      <content:encoded><![CDATA[<p>[curious] คำถามที่น่าคิดก็คือ ถ้าเรามองเป้าหมายระยะยาวเรื่องการมีอายุยืนยาวและลดความเสี่ยงการเสียชีวิตจากโรคเรื้อรัง ระหว่าง คุณภาพของอาหารที่กิน กับ การขยับร่างกายและความฟิตของหัวใจและปอด อย่างไหนกันแน่ที่มีน้ำหนักต่อชีวิตของเรามากกว่ากัน…</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-23-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-23-1015.mp3" length="8374691" type="audio/mpeg"/>
+      <itunes:title>กินคลีนแต่ไม่ขยับตัว vs กินธรรมดาแต่ออกกำลังกาย: งานวิจัยใน Mayo Clinic Proceedings ชี้ว่า &quot;การขยับร่างกาย&quot; มีผลต่ออายุยืนมากกว่าที่คิด</itunes:title>
+      <itunes:duration>00:08:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ทำไมคนมาตรฐานสูงถึงชอบผัดวันประกันพรุ่ง: เมื่อนักวิจัยนิวยอร์กจับอาการ &quot;เดี๋ยวพรุ่งนี้ค่อยทำ&quot; มาคำนวณเป็นคณิตศาสตร์</title>
       <description>[curious] เวลาเกิดเรื่องแบบนี้ หลายคนมักจะโทษตัวเองว่าขี้เกียจ ไม่มีวินัย หรือจัดการเวลาไม่เป็น แต่เมื่อวันที่สิบเจ็ดธันวาคม สองพันยี่สิบหก ที่ผ่านมานี้เองค่ะ มีงานวิจัยชิ้นใหม่ที่ตีพิมพ์ในวารสารวิชาการ ไซโคโลจิคอล รีวิว…</description>
