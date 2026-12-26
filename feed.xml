@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:33:29 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:30:26 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>โปรเจกต์ลับที่ผู้บริหารถอดปลั๊ก กับสมุดโน้ตที่ทวงสิทธิบัตรคืน: เบื้องหลัง Ozempic จากหนังสือ Off the Scales ที่ติดโผหนังสือธุรกิจยอดเยี่ยมแห่งปี 2026</title>
+      <description>[curious] แต่แทนที่จะมีความสุข ซาร่ากลับรู้สึกหงุดหงิดและโกรธอยู่ในใจค่ะ ทำไมน่ะเหรอคะ เพราะในช่วงหกเดือนก่อนหน้านั้น เธอลดน้ำหนักไปได้เจ็ดสิบปอนด์ หรือประมาณสามสิบสองกิโลกรัม ด้วยยาที่ชื่อว่า โอเซมปิก…</description>
+      <content:encoded><![CDATA[<p>[curious] แต่แทนที่จะมีความสุข ซาร่ากลับรู้สึกหงุดหงิดและโกรธอยู่ในใจค่ะ ทำไมน่ะเหรอคะ เพราะในช่วงหกเดือนก่อนหน้านั้น เธอลดน้ำหนักไปได้เจ็ดสิบปอนด์ หรือประมาณสามสิบสองกิโลกรัม ด้วยยาที่ชื่อว่า โอเซมปิก…</p>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-26-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-26-1015.mp3" length="10017270" type="audio/mpeg"/>
+      <itunes:title>โปรเจกต์ลับที่ผู้บริหารถอดปลั๊ก กับสมุดโน้ตที่ทวงสิทธิบัตรคืน: เบื้องหลัง Ozempic จากหนังสือ Off the Scales ที่ติดโผหนังสือธุรกิจยอดเยี่ยมแห่งปี 2026</itunes:title>
+      <itunes:duration>00:10:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>รถไร้พวงมาลัยที่ขับมาส่งตัวเองถึงหน้าบ้าน แต่ถ้าไม่จ่ายเดือนละ 299 ดอลลาร์ รถจะกลายเป็นก้อนเหล็ก: บทเรียนโมเดลธุรกิจจาก Cybercab คันแรกของ Tesla</title>
       <description>[curious] ฟังดูเหมือนฉากเปิดหนังไซไฟใช่ไหมคะ แต่นี่คือเรื่องจริงที่เพิ่งเกิดขึ้นสดๆ ร้อนๆ เมื่อวันพุธที่ยี่สิบสามธันวาคม ปีสองพันยี่สิบหก ที่เมืองออสติน รัฐเท็กซัส เมื่อ เทสลา ส่งมอบรถแท็กซี่ไร้คนขับรุ่น ไซเบอร์แค็บ…</description>
