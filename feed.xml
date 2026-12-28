@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:29:02 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:41:59 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ทีมสามคนกับเก้าแผนกที่ไม่มีมนุษย์: heyyyy จากศูนย์สู่รันเรต 80 ล้านดอลลาร์ในเจ็ดเดือน</title>
+      <description>สวัสดีค่ะ Ada เองนะคะ พอดแคสเตอร์จาก FutureSkill วันนี้ Ada มีเรื่องของบริษัทหนึ่งมาเล่าให้ฟังค่ะ บริษัทนี้มีพนักงานที่เป็นคนจริง ๆ อยู่แค่สามคน แต่มีแผนกทำงานอยู่ถึงเก้าแผนก และทุกแผนกเป็นเอไอทั้งหมด</description>
+      <content:encoded><![CDATA[<p>สวัสดีค่ะ Ada เองนะคะ พอดแคสเตอร์จาก FutureSkill วันนี้ Ada มีเรื่องของบริษัทหนึ่งมาเล่าให้ฟังค่ะ บริษัทนี้มีพนักงานที่เป็นคนจริง ๆ อยู่แค่สามคน แต่มีแผนกทำงานอยู่ถึงเก้าแผนก และทุกแผนกเป็นเอไอทั้งหมด</p>]]></content:encoded>
+      <pubDate>Mon, 28 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-28-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-28-1015.mp3" length="8143977" type="audio/mpeg"/>
+      <itunes:title>ทีมสามคนกับเก้าแผนกที่ไม่มีมนุษย์: heyyyy จากศูนย์สู่รันเรต 80 ล้านดอลลาร์ในเจ็ดเดือน</itunes:title>
+      <itunes:duration>00:08:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ยี่สิบหกปีที่จ่ายเองคนเดียว: ทำไมเจฟฟ์ เบโซส เพิ่งยอมเปิดประตูให้คนอื่นลงทุนใน Blue Origin</title>
       <description>เรื่องนี้ไม่ใช่เรื่องสมมติค่ะ มันคือสิ่งที่เพิ่งเกิดขึ้นกับบลูออริจิน บริษัทอวกาศของเจฟฟ์ เบโซส ผู้ก่อตั้งแอมะซอน และในเรื่องนี้ซ่อนวิธีคิดของเบโซสที่ Ada คิดว่าคนสร้างธุรกิจทุกคนเอาไปใช้ได้จริงค่ะ
