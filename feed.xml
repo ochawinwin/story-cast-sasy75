@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:41:59 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:23:08 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,18 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>หกในสิบคนยังทำตามปณิธานปีใหม่ได้ครบปี: งานวิจัยสวีเดนที่บอกว่าเคล็ดลับไม่ใช่การพยายามให้หนักขึ้น แต่คือการมองเป้าหมายเป็นประภาคาร</title>
+      <description>ภาพที่เราคุ้นกันดีคือ ต้นเดือนมกราคม คนแห่ไปซื้อรองเท้าวิ่งคู่ใหม่ สมัครฟิตเนส ตั้งใจเก็บเงิน ตั้งใจเล่นมือถือน้อยลง แล้วผ่านไปไม่กี่สัปดาห์ รองเท้าคู่นั้นก็ไปนอนเก็บฝุ่นอยู่บนชั้น…</description>
+      <content:encoded><![CDATA[<p>ภาพที่เราคุ้นกันดีคือ ต้นเดือนมกราคม คนแห่ไปซื้อรองเท้าวิ่งคู่ใหม่ สมัครฟิตเนส ตั้งใจเก็บเงิน ตั้งใจเล่นมือถือน้อยลง แล้วผ่านไปไม่กี่สัปดาห์ รองเท้าคู่นั้นก็ไปนอนเก็บฝุ่นอยู่บนชั้น…</p>]]></content:encoded>
+      <pubDate>Tue, 29 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-29-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-29-1015.mp3" length="7665832" type="audio/mpeg"/>
+      <itunes:title>หกในสิบคนยังทำตามปณิธานปีใหม่ได้ครบปี: งานวิจัยสวีเดนที่บอกว่าเคล็ดลับไม่ใช่การพยายามให้หนักขึ้น แต่คือการมองเป้าหมายเป็นประภาคาร</itunes:title>
+      <itunes:duration>00:07:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>ทีมสามคนกับเก้าแผนกที่ไม่มีมนุษย์: heyyyy จากศูนย์สู่รันเรต 80 ล้านดอลลาร์ในเจ็ดเดือน</title>
       <description>สวัสดีค่ะ Ada เองนะคะ พอดแคสเตอร์จาก FutureSkill วันนี้ Ada มีเรื่องของบริษัทหนึ่งมาเล่าให้ฟังค่ะ บริษัทนี้มีพนักงานที่เป็นคนจริง ๆ อยู่แค่สามคน แต่มีแผนกทำงานอยู่ถึงเก้าแผนก และทุกแผนกเป็นเอไอทั้งหมด</description>
