@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:23:08 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:19:56 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ปีที่วอลล์สตรีททายผิดเกือบทุกข้อ แต่ดันทายดัชนีหุ้นถูก: บทเรียนส่งท้ายปี 2026 ว่าทำไมเราไม่ควรลงทุนตามคำทำนาย</title>
+      <description>เมื่อวันที่ 29 ธันวาคมที่ผ่านมา Ruben Dominguez ผู้เขียนจดหมายข่าวการลงทุน The Market Corner ได้เขียนบทความทบทวนปีที่ชื่อว่า วอลล์สตรีททาย เอสแอนด์พี ห้าร้อย ปี 2026 เกือบถูก และผิดเรื่องอื่นทั้งหมด ประโยคหนึ่งในบทความนั้นจี้ใจมากค่ะ…
+แหล่งที่มา: The Market Corner — Wall Street Got the S&amp;P 500 Almost Right in 2026 and Everything Else Wrong (29 ธ.ค. 2026) https://www.the-market-corner.com/p/2026-market-review-wall-street-forecasts-scored | TickerLayer — How did the markets do in 2026? (30 ธ.ค. 2026) https://tickerlayer.com/learn/stock-market-2026</description>
+      <content:encoded><![CDATA[<p>เมื่อวันที่ 29 ธันวาคมที่ผ่านมา Ruben Dominguez ผู้เขียนจดหมายข่าวการลงทุน The Market Corner ได้เขียนบทความทบทวนปีที่ชื่อว่า วอลล์สตรีททาย เอสแอนด์พี ห้าร้อย ปี 2026 เกือบถูก และผิดเรื่องอื่นทั้งหมด ประโยคหนึ่งในบทความนั้นจี้ใจมากค่ะ…</p><p>แหล่งที่มา:</p><ul><li><a href="https://www.the-market-corner.com/p/2026-market-review-wall-street-forecasts-scored">The Market Corner — Wall Street Got the S&amp;P 500 Almost Right in 2026 and Everything Else Wrong (29 ธ.ค. 2026)</a></li><li><a href="https://tickerlayer.com/learn/stock-market-2026">TickerLayer — How did the markets do in 2026? (30 ธ.ค. 2026)</a></li></ul>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2026-12-31-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2026-12-31-1015.mp3" length="7069404" type="audio/mpeg"/>
+      <itunes:title>ปีที่วอลล์สตรีททายผิดเกือบทุกข้อ แต่ดันทายดัชนีหุ้นถูก: บทเรียนส่งท้ายปี 2026 ว่าทำไมเราไม่ควรลงทุนตามคำทำนาย</itunes:title>
+      <itunes:duration>00:07:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>หกในสิบคนยังทำตามปณิธานปีใหม่ได้ครบปี: งานวิจัยสวีเดนที่บอกว่าเคล็ดลับไม่ใช่การพยายามให้หนักขึ้น แต่คือการมองเป้าหมายเป็นประภาคาร</title>
       <description>ภาพที่เราคุ้นกันดีคือ ต้นเดือนมกราคม คนแห่ไปซื้อรองเท้าวิ่งคู่ใหม่ สมัครฟิตเนส ตั้งใจเก็บเงิน ตั้งใจเล่นมือถือน้อยลง แล้วผ่านไปไม่กี่สัปดาห์ รองเท้าคู่นั้นก็ไปนอนเก็บฝุ่นอยู่บนชั้น…</description>
