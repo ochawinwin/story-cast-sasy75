@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</description>
     <language>th</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:54:45 +0700</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 00:43:40 +0700</lastBuildDate>
     <itunes:author>Ada · FutureSkill</itunes:author>
     <itunes:summary>พอดแคสต์ภาษาไทยวันละ 2 ตอน (10:15 และ 18:00) โดย Ada พอดแคสเตอร์จาก FutureSkill เล่าเรื่อง AI ธุรกิจ สตาร์ทอัพ การลงทุน การพัฒนาตัวเอง และสุขภาพ ให้ฉลาดขึ้นทุกวัน</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
     <itunes:image href="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg"/>
     <itunes:category text="Technology"/>
     <image><url>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/cover.jpg</url><title>Ada – Get Smarter Everyday</title><link>https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/index.html</link></image>
+    <item>
+      <title>ไม่ต้องหมื่นก้าวก็ได้: งานวิจัย 64,743 คนบอกว่า &quot;เดินเร็วขึ้นอีกนิด&quot; อาจมีค่าพอ ๆ กับ &quot;เดินให้มากขึ้น&quot;</title>
+      <description>ฟังดูดีใช่ไหมคะ แต่ถ้าคุณผู้ฟังเคยลองจริง ๆ จะรู้ว่ามันไม่ง่ายเลย วันไหนประชุมติดกันทั้งวัน เปิดแอปดูตอนสี่ทุ่มแล้วเห็นตัวเลขแค่สามพันกว่าก้าว ความรู้สึกแรกที่ตามมามักไม่ใช่แรงบันดาลใจ แต่เป็นความรู้สึกว่า ล้มเหลวอีกแล้ว…
+แหล่งที่มา: aSweatlife: Walking Pace and Steps (22 ธ.ค. 2026) https://asweatlife.com/2026/12/walking-pace-daily-steps-study/ | The Seattle Times / The Washington Post: Scientists may have found the walking &#x27;sweet spot&#x27; for longevity (8 ธ.ค. 2026) https://www.seattletimes.com/nation-world/scientists-may-have-found-the-walking-sweet-spot-for-longevity/</description>
+      <content:encoded><![CDATA[<p>ฟังดูดีใช่ไหมคะ แต่ถ้าคุณผู้ฟังเคยลองจริง ๆ จะรู้ว่ามันไม่ง่ายเลย วันไหนประชุมติดกันทั้งวัน เปิดแอปดูตอนสี่ทุ่มแล้วเห็นตัวเลขแค่สามพันกว่าก้าว ความรู้สึกแรกที่ตามมามักไม่ใช่แรงบันดาลใจ แต่เป็นความรู้สึกว่า ล้มเหลวอีกแล้ว…</p><p>แหล่งที่มา:</p><ul><li><a href="https://asweatlife.com/2026/12/walking-pace-daily-steps-study/">aSweatlife: Walking Pace and Steps (22 ธ.ค. 2026)</a></li><li><a href="https://www.seattletimes.com/nation-world/scientists-may-have-found-the-walking-sweet-spot-for-longevity/">The Seattle Times / The Washington Post: Scientists may have found the walking &#x27;sweet spot&#x27; for longevity (8 ธ.ค. 2026)</a></li></ul>]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 10:15:00 +0700</pubDate>
+      <guid isPermaLink="false">smartstory-2027-01-02-1015</guid>
+      <enclosure url="https://raw.githubusercontent.com/ochawinwin/story-cast-sasy75/main/episodes/2027-01-02-1015.mp3" length="6733783" type="audio/mpeg"/>
+      <itunes:title>ไม่ต้องหมื่นก้าวก็ได้: งานวิจัย 64,743 คนบอกว่า &quot;เดินเร็วขึ้นอีกนิด&quot; อาจมีค่าพอ ๆ กับ &quot;เดินให้มากขึ้น&quot;</itunes:title>
+      <itunes:duration>00:07:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>สมัครหกพันเท่า แต่ได้หุ้นแค่ห้าเปอร์เซ็นต์: ชิปจอจากเซินเจิ้นที่ราคาเด้งเท่าตัวในวันแรก กับคำถามว่าเรากำลังซื้อธุรกิจหรือซื้อความร้อนแรง</title>
       <description>ตัวแรกชื่อ Shenzhen CVA Innovation บริษัทออกแบบชิปจากเซินเจิ้น ตั้งราคาขายหุ้นไอพีโอไว้ที่ 38.88 ดอลลาร์ฮ่องกง พอปิดตลาดวันแรก ราคาไปอยู่ที่ 81.50 ดอลลาร์ฮ่องกง บวกไปราว 109.6 เปอร์เซ็นต์ ส่วนอีกตัวคือ XTX Technology…
